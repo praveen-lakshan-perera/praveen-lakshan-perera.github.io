@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Host: https://praveen-lakshan-perera.github.io
+Sitemap: https://praveen-lakshan-perera.github.io/sitemap.xml
