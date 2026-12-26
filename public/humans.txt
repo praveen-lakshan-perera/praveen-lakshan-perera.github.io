@@ -1,0 +1,12 @@
+/* TEAM */
+Developer & Designer: Praveen Lakshan Perera (J. A. P. L. Perera)
+Role: Software Engineer, Product Builder, Co-Founder of LexoraTech & Creator at LuckyLabs
+Site: https://praveen-lakshan-perera.github.io/
+LinkedIn: https://www.linkedin.com/in/praveen-lakshan-perera/
+GitHub: https://github.com/PraveenLakshan
+Email: praveenlakshan05@gmail.com
+Location: Sri Lanka
+
+/* SITE */
+Standards: HTML5, CSS3, TypeScript, Schema.org JSON-LD, Open Graph
+Stack: React, Vite, Tailwind CSS, Framer Motion
