@@ -66,7 +66,7 @@ export function SpotlightCard({
   const baseStyles =
     variant === 'dark'
       ? 'border border-white/[0.11] bg-white/[0.045] text-white backdrop-blur-2xl shadow-glass-dark'
-      : 'border border-slate-900/[0.09] dark:border-white/[0.1] bg-white/78 dark:bg-[#081023]/72 backdrop-blur-2xl shadow-glass dark:shadow-glass-dark hover:shadow-glass-hover';
+      : 'border border-slate-900/[0.09] dark:border-white/[0.1] bg-white/80 dark:bg-[#081023]/80 backdrop-blur-2xl shadow-glass dark:shadow-glass-dark hover:shadow-glass-hover';
 
   return (
     <motion.div

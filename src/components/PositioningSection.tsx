@@ -20,7 +20,7 @@ export function PositioningSection() {
         <SectionHeader
           eyebrow="Core Positioning"
           title="Software Engineering, Product Thinking, AI Systems, And Premium UI/UX"
-          description="A balanced engineering direction built around useful, scalable, elegant, and intelligent digital products."
+          description="A Balanced Engineering Direction Built Around Useful, Scalable, Elegant, And Intelligent Digital Products."
         />
 
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

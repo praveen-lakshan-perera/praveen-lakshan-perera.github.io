@@ -10,7 +10,7 @@ export function AboutSection() {
         <SectionHeader
           eyebrow="About Me"
           title="Engineering Premium Digital Products With Purpose And Precision"
-          description="Praveen Lakshan Perera (J. A. P. L. Perera) — Final-year Software Engineering undergraduate, Co-Founder of LexoraTech, and creator at LuckyLabs in Sri Lanka."
+          description="Praveen Lakshan Perera (J. A. P. L. Perera) — Final-Year Software Engineering Undergraduate, Co-Founder Of LexoraTech, And Creator At LuckyLabs In Sri Lanka."
           align="center"
         />
 
@@ -27,13 +27,13 @@ export function AboutSection() {
               </h3>
               <div className="mt-5 space-y-4 text-[0.98rem] leading-[1.8] text-slate-600 dark:text-slate-300">
                 <p>
-                  I&rsquo;m <strong className="font-bold text-brand-navy dark:text-white">Praveen Lakshan Perera</strong>. My work sits at the intersection of software engineering, product strategy, native desktop/mobile systems, refined interface design, and AI-powered experiences.
+                  I&rsquo;m <strong className="font-bold text-brand-navy dark:text-white">Praveen Lakshan Perera</strong>. My Work Sits At The Intersection Of Software Engineering, Product Strategy, Native Desktop/Mobile Systems, Refined Interface Design, And AI-Powered Experiences.
                 </p>
                 <p>
-                  I build software that unites scalable architecture, thoughtful UI/UX, measurable business value, and everyday usability — spanning full-stack web platforms, native Windows applications like <strong className="font-semibold text-brand-navy dark:text-slate-100">CLERVYN</strong> (.NET 8 WPF), Android apps in Kotlin, e-commerce stores, and browser-based creator suites.
+                  I Build Software That Unites Scalable Architecture, Thoughtful UI/UX, Measurable Business Value, And Everyday Usability — Spanning Full-Stack Web Platforms, Native Windows Applications Like <strong className="font-semibold text-brand-navy dark:text-slate-100">CLERVYN</strong> (.NET 8 WPF), Android Apps In Kotlin, E-Commerce Stores, And Browser-Based Creator Suites.
                 </p>
                 <p>
-                  Through <strong className="font-semibold text-brand-navy dark:text-slate-100">LexoraTech</strong> and <strong className="font-semibold text-brand-navy dark:text-slate-100">LuckyLabs</strong>, my goal is to ship software that feels technically rock-solid, visually timeless, and engineered to scale.
+                  Through <strong className="font-semibold text-brand-navy dark:text-slate-100">LexoraTech</strong> And <strong className="font-semibold text-brand-navy dark:text-slate-100">LuckyLabs</strong>, My Goal Is To Ship Software That Feels Technically Rock-Solid, Visually Timeless, And Engineered To Scale.
                 </p>
               </div>
             </SpotlightCard>

@@ -41,7 +41,7 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
       ...NAV_LINKS.map((link) => ({
         id: `nav-${link.id}`,
         group: 'Navigate' as const,
-        label: `Go to ${link.label}`,
+        label: `Go To ${link.label}`,
         hint: `#${link.id}`,
         icon: 'arrow' as const,
         onSelect: () => {
@@ -63,7 +63,7 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
       {
         id: 'action-theme',
         group: 'Actions',
-        label: theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode',
+        label: theme === 'dark' ? 'Switch To Light Mode' : 'Switch To Dark Mode',
         hint: 'Theme',
         icon: 'theme',
         onSelect: () => {
@@ -198,7 +198,7 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
             onClick={(e) => e.stopPropagation()}
             role="dialog"
             aria-modal="true"
-            aria-label="Quick command palette"
+            aria-label="Quick Command Palette"
             className="w-full max-w-lg overflow-hidden rounded-[26px] border border-slate-900/15 bg-white/95 shadow-[0_32px_100px_rgba(15,23,42,0.28)] backdrop-blur-2xl dark:border-white/15 dark:bg-[#091124]/95 dark:shadow-[0_32px_110px_rgba(0,0,0,0.75)]"
           >
             {/* Search Input */}
@@ -209,7 +209,7 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
                 type="text"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Type a command or jump to a section..."
+                placeholder="Type A Command Or Jump To A Section..."
                 className="w-full bg-transparent text-sm font-medium text-brand-navy outline-none placeholder:text-slate-400 dark:text-white dark:placeholder:text-slate-500"
               />
               <kbd className="rounded-lg border border-slate-900/10 bg-slate-100 px-2 py-0.5 text-[0.68rem] font-bold text-slate-500 dark:border-white/10 dark:bg-white/10 dark:text-slate-400">
@@ -221,7 +221,7 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
             <div className="custom-scrollbar max-h-[340px] overflow-y-auto p-2.5">
               {filtered.length === 0 ? (
                 <div className="py-10 text-center text-sm text-slate-500 dark:text-slate-400">
-                  No matching commands found.
+                  No Matching Commands Found.
                 </div>
               ) : (
                 filtered.map((item, idx) => {
@@ -234,7 +234,7 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
                       onClick={item.onSelect}
                       className={`flex w-full items-center justify-between gap-3 rounded-2xl px-3.5 py-3 text-left text-sm font-semibold transition-all ${
                         active
-                          ? 'bg-gradient-to-r from-brand-blue/12 via-brand-blue-2/10 to-brand-gold/10 text-brand-navy dark:from-blue-500/20 dark:via-indigo-500/15 dark:to-brand-gold/15 dark:text-white'
+                          ? 'bg-gradient-to-r from-brand-blue/15 via-brand-blue-2/10 to-brand-gold/10 text-brand-navy dark:from-blue-500/20 dark:via-indigo-500/15 dark:to-brand-gold/15 dark:text-white'
                           : 'text-slate-600 dark:text-slate-300'
                       }`}
                     >

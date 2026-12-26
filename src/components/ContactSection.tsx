@@ -84,7 +84,7 @@ export function ContactSection() {
 
     if (!name.trim() || !email.trim() || !subject.trim() || !projectType.trim() || !message.trim()) {
       setStatus({
-        text: 'Please complete all required fields, including selecting a project type.',
+        text: 'Please Complete All Required Fields, Including Selecting A Project Type.',
         tone: 'error',
       });
       if (!projectType.trim()) {
@@ -100,11 +100,11 @@ export function ContactSection() {
         `Email: ${email.trim()}\n` +
         `Project Type: ${projectType.trim()}\n\n` +
         `Message:\n${message.trim()}\n\n` +
-        `Best regards,\n${name.trim()}`
+        `Best Regards,\n${name.trim()}`
     );
 
     setStatus({
-      text: 'Opening your email app with the message prepared.',
+      text: 'Opening Your Email App With The Message Prepared.',
       tone: 'success',
     });
 
@@ -141,7 +141,7 @@ export function ContactSection() {
                 </h2>
 
                 <p className="mt-4 text-[0.96rem] leading-[1.75] text-slate-300">
-                  Open to collaborations, product ideas, software engineering roles, UI/UX upgrades, and AI-powered product concepts.
+                  Open To Collaborations, Product Ideas, Software Engineering Roles, UI/UX Upgrades, And AI-Powered Product Concepts.
                 </p>
               </div>
 
@@ -166,7 +166,7 @@ export function ContactSection() {
                   <button
                     type="button"
                     onClick={handleCopyEmail}
-                    aria-label="Copy email address"
+                    aria-label="Copy Email Address"
                     className="inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-white/15 bg-white/10 px-3 py-2 text-xs font-bold text-white transition-colors hover:bg-white/20"
                   >
                     {copied ? (
@@ -195,7 +195,7 @@ export function ContactSection() {
                   <div>
                     <span className="block text-xs font-bold text-slate-300">LinkedIn</span>
                     <strong className="mt-0.5 block text-[0.92rem] font-extrabold text-white">
-                      Connect with me
+                      Connect With Me
                     </strong>
                   </div>
                 </a>
@@ -212,7 +212,7 @@ export function ContactSection() {
                   <div>
                     <span className="block text-xs font-bold text-slate-300">GitHub</span>
                     <strong className="mt-0.5 block text-[0.92rem] font-extrabold text-white">
-                      Follow my engineering work
+                      Follow My Engineering Work
                     </strong>
                   </div>
                 </a>
@@ -252,7 +252,7 @@ export function ContactSection() {
                       type="text"
                       value={name}
                       onChange={(e) => setName(e.target.value)}
-                      placeholder="Enter your name"
+                      placeholder="Enter Your Name"
                       required
                       className="min-h-[52px] w-full rounded-2xl border border-slate-900/10 bg-slate-50/90 px-4 text-sm font-medium text-brand-navy outline-none transition-all placeholder:text-slate-400 focus:border-brand-blue-2/40 focus:bg-white focus:ring-4 focus:ring-blue-600/10 dark:border-white/10 dark:bg-white/[0.05] dark:text-white dark:placeholder:text-slate-500 dark:focus:border-brand-gold/50 dark:focus:bg-slate-900 dark:focus:ring-brand-gold/10"
                     />
@@ -270,7 +270,7 @@ export function ContactSection() {
                       type="email"
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      placeholder="you@example.com"
+                      placeholder="Enter Your Email"
                       required
                       className="min-h-[52px] w-full rounded-2xl border border-slate-900/10 bg-slate-50/90 px-4 text-sm font-medium text-brand-navy outline-none transition-all placeholder:text-slate-400 focus:border-brand-blue-2/40 focus:bg-white focus:ring-4 focus:ring-blue-600/10 dark:border-white/10 dark:bg-white/[0.05] dark:text-white dark:placeholder:text-slate-500 dark:focus:border-brand-gold/50 dark:focus:bg-slate-900 dark:focus:ring-brand-gold/10"
                     />
@@ -288,7 +288,7 @@ export function ContactSection() {
                       type="text"
                       value={subject}
                       onChange={(e) => setSubject(e.target.value)}
-                      placeholder="Project discussion, collaboration, UI/UX, AI product..."
+                      placeholder="Project Discussion, Collaboration, UI/UX, AI Product..."
                       required
                       className="min-h-[52px] w-full rounded-2xl border border-slate-900/10 bg-slate-50/90 px-4 text-sm font-medium text-brand-navy outline-none transition-all placeholder:text-slate-400 focus:border-brand-blue-2/40 focus:bg-white focus:ring-4 focus:ring-blue-600/10 dark:border-white/10 dark:bg-white/[0.05] dark:text-white dark:placeholder:text-slate-500 dark:focus:border-brand-gold/50 dark:focus:bg-slate-900 dark:focus:ring-brand-gold/10"
                     />
@@ -326,7 +326,7 @@ export function ContactSection() {
                               : 'font-medium text-slate-400 dark:text-slate-500'
                           }
                         >
-                          {projectType || 'Select a project type'}
+                          {projectType || 'Select A Project Type'}
                         </span>
 
                         <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-brand-blue via-brand-blue-2 to-brand-purple text-white shadow-sm">
@@ -394,7 +394,7 @@ export function ContactSection() {
                       id="contact-message"
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
-                      placeholder="Tell me about your idea, project scope, timeline, or collaboration..."
+                      placeholder="Tell Me About Your Idea, Project Scope, Timeline, Or Collaboration..."
                       required
                       rows={5}
                       className="min-h-[140px] w-full resize-y rounded-2xl border border-slate-900/10 bg-slate-50/90 p-4 text-sm font-medium text-brand-navy outline-none transition-all placeholder:text-slate-400 focus:border-brand-blue-2/40 focus:bg-white focus:ring-4 focus:ring-blue-600/10 dark:border-white/10 dark:bg-white/[0.05] dark:text-white dark:placeholder:text-slate-500 dark:focus:border-brand-gold/50 dark:focus:bg-slate-900 dark:focus:ring-brand-gold/10"
@@ -412,7 +412,7 @@ export function ContactSection() {
                   </button>
 
                   <p className="text-xs text-slate-500 dark:text-slate-400">
-                    Opens your email app — no form data is stored.
+                    Opens Your Email App — No Form Data Is Stored.
                   </p>
                 </div>
 

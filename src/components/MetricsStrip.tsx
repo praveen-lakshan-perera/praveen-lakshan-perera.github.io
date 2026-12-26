@@ -37,7 +37,7 @@ function AnimatedNumber({ target, suffix = '' }: { target: number; suffix?: stri
 
 export function MetricsStrip() {
   return (
-    <section aria-label="Engineering highlights" className="pt-14 sm:pt-16">
+    <section aria-label="Engineering Highlights" className="pt-14 sm:pt-16">
       <div className="mx-auto w-[min(100%-26px,1180px)] sm:w-[min(100%-40px,1180px)]">
         <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
           {ENGINEERING_METRICS.map((metric, idx) => (

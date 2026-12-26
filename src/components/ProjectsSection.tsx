@@ -56,7 +56,7 @@ function ProjectPreviewBanner({
           <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="inline-flex items-center gap-2 rounded-full bg-white/90 px-3 py-1 font-mono text-[0.68rem] font-extrabold text-slate-800 shadow-sm dark:bg-slate-950/80 dark:text-sky-300">
               <span className="h-2 w-2 rounded-full bg-emerald-500" />
-              CLERVYN · v1.0.0 · .NET 8 WPF
+              CLERVYN · V1.0.0 · .NET 8 WPF
             </span>
             <span className="inline-flex items-center gap-1 rounded-full bg-slate-950/80 px-2.5 py-0.5 text-[0.65rem] font-bold text-sky-300">
               <Shield className="h-3 w-3 text-emerald-400" />
@@ -187,7 +187,7 @@ function ProjectPreviewBanner({
               Native Android Architecture
             </p>
             <p className="text-[0.68rem] font-medium text-slate-600 dark:text-slate-300">
-              Local-first · Clean UI Flows
+              Local-First · Clean UI Flows
             </p>
           </div>
           <div className="flex h-24 w-16 shrink-0 flex-col justify-between rounded-2xl border-2 border-slate-900/15 bg-white/85 p-2 shadow-md dark:border-white/20 dark:bg-slate-950/80">
@@ -260,14 +260,14 @@ export function ProjectsSection() {
         <SectionHeader
           eyebrow="Featured Projects"
           title="Flagship Native Systems, Web Platforms, And AI Products"
-          description="Shipped desktop suites, browser workspaces, e-commerce storefronts, native Android engineering, and AI-driven interfaces."
+          description="Shipped Desktop Suites, Browser Workspaces, E-Commerce Storefronts, Native Android Engineering, And AI-Driven Interfaces."
         />
 
         {/* Platform Filter Tabs */}
         <div className="mb-8 flex flex-wrap items-center gap-2">
           <div
             role="tablist"
-            aria-label="Filter projects by platform"
+            aria-label="Filter Projects By Platform"
             className="inline-flex flex-wrap gap-1.5 rounded-full border border-slate-900/10 bg-white/75 p-1.5 backdrop-blur-xl dark:border-white/10 dark:bg-white/[0.04]"
           >
             {PROJECT_FILTERS.map((filter) => {
@@ -524,7 +524,7 @@ export function ProjectsSection() {
               onClick={(e) => e.stopPropagation()}
               role="dialog"
               aria-modal="true"
-              aria-label={`${selected.title} details`}
+              aria-label={`${selected.title} Details`}
               className="custom-scrollbar max-h-[90vh] w-full max-w-xl overflow-y-auto rounded-[30px] border border-slate-900/15 bg-white p-6 shadow-2xl dark:border-white/15 dark:bg-[#081023] sm:p-8"
             >
               <div className="flex items-start justify-between gap-4">
@@ -539,7 +539,7 @@ export function ProjectsSection() {
                 <button
                   type="button"
                   onClick={() => setSelected(null)}
-                  aria-label="Close project details"
+                  aria-label="Close Project Details"
                   className="grid h-10 w-10 shrink-0 place-items-center rounded-2xl bg-slate-100 text-brand-navy transition-colors hover:bg-slate-200 dark:bg-white/10 dark:text-white dark:hover:bg-white/20"
                 >
                   <X className="h-5 w-5" />

@@ -22,7 +22,7 @@ export function SkillsSection() {
         <SectionHeader
           eyebrow="Technology Stack"
           title="Modern Tools For Building Scalable, Premium Products"
-          description="A practical technology ecosystem spanning frontend frameworks, backend services, native mobile apps, databases, and interface craft."
+          description="A Practical Technology Ecosystem Spanning Frontend Frameworks, Backend Services, Native Mobile Apps, Databases, And Interface Craft."
           align="center"
         />
 
@@ -30,7 +30,7 @@ export function SkillsSection() {
         <div className="mb-10 flex justify-center">
           <div
             role="tablist"
-            aria-label="Filter technology stack"
+            aria-label="Filter Technology Stack"
             className="inline-flex flex-wrap justify-center gap-1.5 rounded-full border border-slate-900/10 bg-white/75 p-1.5 backdrop-blur-xl dark:border-white/10 dark:bg-white/[0.04]"
           >
             {FILTERS.map((filter) => {

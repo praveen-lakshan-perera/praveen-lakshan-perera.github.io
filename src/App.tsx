@@ -38,7 +38,7 @@ export default function App() {
         href="#main-content"
         className="sr-only fixed left-4 top-4 z-[200] rounded-full bg-brand-navy px-5 py-2.5 text-sm font-bold text-white shadow-xl focus:not-sr-only"
       >
-        Skip to main content
+        Skip To Main Content
       </a>
 
       {/* Smooth silk aurora backdrop — zero grid squares */}

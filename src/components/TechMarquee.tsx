@@ -5,7 +5,7 @@ export function TechMarquee() {
 
   return (
     <section
-      aria-label="Core technology stack"
+      aria-label="Core Technology Stack"
       className="marquee-group relative overflow-hidden border-y border-slate-900/10 bg-white/60 py-6 backdrop-blur-xl dark:border-white/10 dark:bg-slate-950/55"
     >
       <div className="marquee-mask mx-auto max-w-[1440px] overflow-hidden">

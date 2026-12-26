@@ -68,35 +68,35 @@ export function Navbar({ onOpenCommand }: NavbarProps) {
       >
         <div className="mx-auto w-[min(100%-24px,1180px)] sm:w-[min(100%-40px,1180px)]">
           <nav
-            aria-label="Primary navigation"
-            className={`relative flex min-h-[66px] items-center justify-between gap-3 rounded-full border px-3 py-2 backdrop-blur-2xl transition-all duration-300 sm:min-h-[72px] sm:pl-3.5 sm:pr-3 ${
+            aria-label="PRIMARY NAVIGATION"
+            className={`relative flex min-h-[66px] items-center justify-between gap-3 rounded-full border px-3 py-2 uppercase backdrop-blur-2xl transition-all duration-300 sm:min-h-[72px] sm:pl-3.5 sm:pr-3 ${
               scrolled
-                ? 'border-slate-900/10 bg-white/85 shadow-[0_20px_60px_rgba(15,23,42,0.12)] dark:border-white/[0.12] dark:bg-[#070f21]/85 dark:shadow-[0_22px_70px_rgba(0,0,0,0.6)]'
-                : 'border-slate-900/10 bg-white/75 shadow-[0_24px_80px_rgba(15,23,42,0.08)] dark:border-white/[0.09] dark:bg-[#070f21]/72 dark:shadow-[0_24px_80px_rgba(0,0,0,0.5)]'
+                ? 'border-slate-900/10 bg-white/90 shadow-[0_20px_60px_rgba(15,23,42,0.12)] dark:border-white/15 dark:bg-[#070f21]/90 dark:shadow-[0_22px_70px_rgba(0,0,0,0.65)]'
+                : 'border-slate-900/10 bg-white/80 shadow-[0_24px_80px_rgba(15,23,42,0.08)] dark:border-white/10 dark:bg-[#070f21]/80 dark:shadow-[0_24px_80px_rgba(0,0,0,0.55)]'
             }`}
           >
             {/* Brand */}
             <a href="#home" className="flex shrink-0 items-center gap-3 focus:outline-none">
               <Monogram size="sm" />
               <span className="hidden flex-col sm:flex">
-                <strong className="text-[0.95rem] font-extrabold tracking-[-0.03em] text-brand-navy dark:text-white">
+                <strong className="text-[0.86rem] font-extrabold tracking-[0.04em] text-brand-navy dark:text-white">
                   {PROFILE.name}
                 </strong>
-                <span className="text-[0.71rem] font-semibold text-slate-500 dark:text-slate-400">
+                <span className="text-[0.65rem] font-bold tracking-[0.1em] text-slate-500 dark:text-slate-400">
                   {PROFILE.role}
                 </span>
               </span>
             </a>
 
             {/* Desktop Pill Nav */}
-            <div className="hidden items-center gap-1 rounded-full border border-slate-900/[0.06] bg-slate-100/85 p-1.5 dark:border-white/[0.09] dark:bg-white/[0.04] lg:flex">
+            <div className="hidden items-center gap-1 rounded-full border border-slate-900/[0.06] bg-slate-100/85 p-1.5 dark:border-white/10 dark:bg-white/[0.05] lg:flex">
               {NAV_LINKS.map((link) => {
                 const isActive = activeSection === link.id;
                 return (
                   <a
                     key={link.id}
                     href={`#${link.id}`}
-                    className={`relative z-10 rounded-full px-4 py-1.5 text-[0.82rem] font-bold transition-colors ${
+                    className={`relative z-10 rounded-full px-3.5 py-1.5 text-[0.74rem] font-extrabold tracking-[0.08em] transition-colors ${
                       isActive
                         ? 'text-brand-navy dark:text-white'
                         : 'text-slate-500 hover:text-brand-navy dark:text-slate-400 dark:hover:text-white'
@@ -106,7 +106,7 @@ export function Navbar({ onOpenCommand }: NavbarProps) {
                       <motion.span
                         layoutId="nav-active-pill"
                         transition={{ type: 'spring', stiffness: 400, damping: 32 }}
-                        className="absolute inset-0 -z-10 rounded-full border border-slate-900/[0.06] bg-white shadow-[0_6px_18px_rgba(15,23,42,0.09)] dark:border-brand-gold/35 dark:bg-gradient-to-r dark:from-blue-600/35 dark:via-indigo-500/30 dark:to-brand-gold/25 dark:shadow-[0_6px_22px_rgba(37,99,235,0.28)]"
+                        className="absolute inset-0 -z-10 rounded-full border border-slate-900/[0.07] bg-white shadow-[0_6px_18px_rgba(15,23,42,0.09)] dark:border-brand-gold/45 dark:bg-transparent dark:bg-gradient-to-r dark:from-[#1e3a8a] dark:via-[#2563eb] dark:to-[#4f46e5] dark:shadow-[0_8px_24px_rgba(37,99,235,0.4)]"
                       />
                     )}
                     {link.label}
@@ -120,9 +120,9 @@ export function Navbar({ onOpenCommand }: NavbarProps) {
               <button
                 type="button"
                 onClick={onOpenCommand}
-                aria-label="Open quick command palette"
+                aria-label="Open Quick Command Palette"
                 title="Quick Command (Ctrl+K)"
-                className="hidden h-10 items-center gap-1.5 rounded-full border border-slate-900/10 bg-white/80 px-3 text-xs font-bold text-slate-600 transition-all hover:-translate-y-0.5 hover:border-brand-blue-2/35 hover:text-brand-navy dark:border-white/[0.12] dark:bg-white/[0.06] dark:text-slate-300 dark:hover:border-brand-gold/40 dark:hover:text-white md:inline-flex"
+                className="hidden h-10 items-center gap-1.5 rounded-full border border-slate-900/10 bg-white/80 px-3 text-xs font-extrabold tracking-[0.06em] text-slate-600 transition-all hover:-translate-y-0.5 hover:border-brand-blue-2/35 hover:text-brand-navy dark:border-white/15 dark:bg-white/[0.06] dark:text-slate-300 dark:hover:border-brand-gold/40 dark:hover:text-white md:inline-flex"
               >
                 <Command className="h-3.5 w-3.5 text-brand-gold" />
                 <span>K</span>
@@ -131,9 +131,9 @@ export function Navbar({ onOpenCommand }: NavbarProps) {
               <button
                 type="button"
                 onClick={toggleTheme}
-                aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
-                title={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
-                className="grid h-10 w-10 place-items-center rounded-full border border-slate-900/10 bg-white/80 text-brand-navy transition-all hover:-translate-y-0.5 hover:border-brand-blue-2/35 hover:shadow-md dark:border-white/[0.12] dark:bg-white/[0.06] dark:text-brand-gold-2 dark:hover:border-brand-gold/45"
+                aria-label={theme === 'dark' ? 'Switch To Light Mode' : 'Switch To Dark Mode'}
+                title={theme === 'dark' ? 'Switch To Light Mode' : 'Switch To Dark Mode'}
+                className="grid h-10 w-10 place-items-center rounded-full border border-slate-900/10 bg-white/80 text-brand-navy transition-all hover:-translate-y-0.5 hover:border-brand-blue-2/35 hover:shadow-md dark:border-white/15 dark:bg-white/[0.06] dark:text-brand-gold-2 dark:hover:border-brand-gold/45"
               >
                 <AnimatePresence mode="wait" initial={false}>
                   {theme === 'dark' ? (
@@ -164,16 +164,16 @@ export function Navbar({ onOpenCommand }: NavbarProps) {
                 href={PROFILE.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-sheen hidden items-center gap-1.5 rounded-full bg-gradient-to-r from-brand-blue via-brand-blue-2 to-brand-purple px-5 py-2.5 text-[0.83rem] font-extrabold text-white shadow-royal transition-transform duration-200 hover:-translate-y-0.5 sm:inline-flex"
+                className="btn-sheen hidden items-center gap-1.5 rounded-full bg-gradient-to-r from-brand-blue via-brand-blue-2 to-brand-purple px-5 py-2.5 text-[0.76rem] font-extrabold tracking-[0.08em] text-white shadow-royal transition-transform duration-200 hover:-translate-y-0.5 sm:inline-flex"
               >
-                LinkedIn
+                LINKEDIN
                 <ArrowUpRight className="h-4 w-4" />
               </a>
 
               <button
                 type="button"
                 onClick={() => setMobileOpen(true)}
-                aria-label="Open navigation menu"
+                aria-label="Open Navigation Menu"
                 aria-expanded={mobileOpen}
                 className="grid h-10 w-10 place-items-center rounded-2xl bg-brand-navy text-white transition-transform active:scale-95 dark:bg-white dark:text-brand-navy lg:hidden"
               >
@@ -200,24 +200,24 @@ export function Navbar({ onOpenCommand }: NavbarProps) {
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
               onClick={(e) => e.stopPropagation()}
-              className="mx-auto max-w-md rounded-[28px] border border-slate-900/10 bg-white p-6 shadow-2xl dark:border-white/10 dark:bg-[#070f21]"
+              className="mx-auto max-w-md rounded-[28px] border border-slate-900/10 bg-white p-6 uppercase shadow-2xl dark:border-white/10 dark:bg-[#070f21]"
             >
               <div className="mb-6 flex items-center justify-between">
                 <div className="flex items-center gap-3">
                   <Monogram size="sm" />
                   <div>
-                    <p className="text-sm font-extrabold text-brand-navy dark:text-white">
+                    <p className="text-sm font-extrabold tracking-[0.05em] text-brand-navy dark:text-white">
                       {PROFILE.name}
                     </p>
-                    <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
-                      Navigation
+                    <p className="text-[0.7rem] font-bold tracking-[0.1em] text-slate-500 dark:text-slate-400">
+                      NAVIGATION
                     </p>
                   </div>
                 </div>
                 <button
                   type="button"
                   onClick={() => setMobileOpen(false)}
-                  aria-label="Close navigation menu"
+                  aria-label="Close Navigation Menu"
                   className="grid h-10 w-10 place-items-center rounded-2xl bg-brand-navy text-white dark:bg-white/10 dark:text-white"
                 >
                   <X className="h-5 w-5" />
@@ -230,7 +230,7 @@ export function Navbar({ onOpenCommand }: NavbarProps) {
                     key={link.id}
                     href={`#${link.id}`}
                     onClick={() => setMobileOpen(false)}
-                    className={`flex items-center justify-between rounded-2xl px-4 py-3.5 text-sm font-extrabold transition-colors ${
+                    className={`flex items-center justify-between rounded-2xl px-4 py-3.5 text-xs font-extrabold tracking-[0.09em] transition-colors ${
                       activeSection === link.id
                         ? 'bg-blue-600/10 text-brand-blue dark:bg-brand-gold/15 dark:text-brand-gold-2'
                         : 'bg-slate-50 text-brand-navy hover:bg-slate-100 dark:bg-white/[0.04] dark:text-slate-200 dark:hover:bg-white/[0.08]'
@@ -247,17 +247,17 @@ export function Navbar({ onOpenCommand }: NavbarProps) {
                   href={PROFILE.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-brand-blue via-brand-blue-2 to-brand-purple px-5 py-3 text-sm font-extrabold text-white shadow-royal"
+                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-brand-blue via-brand-blue-2 to-brand-purple px-5 py-3 text-xs font-extrabold tracking-[0.08em] text-white shadow-royal"
                 >
-                  LinkedIn
+                  LINKEDIN
                   <ArrowUpRight className="h-4 w-4" />
                 </a>
                 <a
                   href="#contact"
                   onClick={() => setMobileOpen(false)}
-                  className="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-brand-gold-2 to-brand-gold px-5 py-3 text-sm font-extrabold text-slate-950"
+                  className="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-brand-gold-2 to-brand-gold px-5 py-3 text-xs font-extrabold tracking-[0.08em] text-slate-950"
                 >
-                  Let&rsquo;s Talk
+                  LET&rsquo;S TALK
                 </a>
               </div>
             </motion.div>
