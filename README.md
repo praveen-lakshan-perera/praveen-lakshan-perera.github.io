@@ -27,7 +27,7 @@
 
 ## ✨ Overview
 
-This Repository Powers The Official Portfolio Website Of **Praveen Lakshan Perera (`J. A. P. L. Perera`)** — Final-Year Software Engineering Undergraduate In Sri Lanka, Co-Founder Of **LexoraTech**, And Creator At **LuckyLabs**.
+This Repository Powers The Official Portfolio Website Of **Praveen Lakshan Perera (`J. A. P. L. Perera`)** — Final-Year Software Engineering Undergraduate In Sri Lanka, Co-Founder Of **LexoraTech**, And Creator At **Lucky Builds**.
 
 Engineered From The Ground Up In **React 19 + TypeScript + Vite + Tailwind CSS + Framer Motion**, The Portfolio Combines Founder-Level Product Storytelling With High-Craft Interactive Motion, Native Performance Chunking, And Complete Technical SEO.
 
@@ -73,7 +73,7 @@ Engineered For Maximum Discoverability Across **Google**, **Bing**, **Social Pla
 
 - **Multi-Variant Identity Indexing**: Cleanly associates `Praveen Lakshan`, `Praveen Lakshan Perera`, `Lakshan Perera`, `Praveen Perera`, `J A P L Perera`, and `J. A. P. L. Perera` across `<title>`, `<meta>`, `Person.alternateName`, and `<noscript>` semantic HTML without visual clutter.
 - **Validated 6-Node JSON-LD `@graph`** (`index.html`):
-  1. `Person` (`givenName`, `additionalName`, `familyName`, `alternateName`, `hasOccupation`, `worksFor` LexoraTech & LuckyLabs, `sameAs`, `knowsAbout`)
+  1. `Person` (`givenName`, `additionalName`, `familyName`, `alternateName`, `hasOccupation`, `worksFor` LexoraTech & Lucky Builds, `sameAs`, `knowsAbout`)
   2. `WebSite`
   3. `ProfilePage`
   4. `BreadcrumbList`
@@ -198,7 +198,7 @@ This Repository Includes A Ready-To-Run GitHub Actions Workflow At `.github/work
 
 **Praveen Lakshan Perera (`J. A. P. L. Perera`)**
 
-Software Engineer · Co-Founder Of **LexoraTech** · Creator At **LuckyLabs**
+Software Engineer · Co-Founder Of **LexoraTech** · Creator At **Lucky Builds**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-praveen--lakshan--perera.github.io-1E3A8A?style=flat-square&logo=googlechrome&logoColor=white)](https://praveen-lakshan-perera.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-praveen--lakshan--perera-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/praveen-lakshan-perera/)

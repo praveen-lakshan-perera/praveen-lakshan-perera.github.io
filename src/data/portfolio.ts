@@ -13,7 +13,7 @@ export const PROFILE = {
   monogram: 'PL',
   role: 'Software Engineer',
   headlineDisplay: 'Premium Product Engineer',
-  kicker: 'Software Engineer • Co-Founder Of LexoraTech • Founder Of LuckyLabs',
+  kicker: 'Software Engineer • Co-Founder Of LexoraTech • Founder Of Lucky Builds',
   heroCopy:
     'I Build Scalable Web Platforms, Native Windows & Android Applications, E-Commerce Ecosystems, And AI-Powered Experiences With A Founder-Level Product Mindset.',
   email: 'praveenlakshan05@gmail.com',
@@ -41,7 +41,7 @@ export const HERO_META = [
   },
   {
     title: 'Co-Founder',
-    subtitle: 'LexoraTech & LuckyLabs',
+    subtitle: 'LexoraTech & Lucky Builds',
   },
   {
     title: 'AI + Native UI',
@@ -67,7 +67,7 @@ export const MARQUEE_TECH = [
 
 export const PROFILE_DETAILS = [
   { label: 'Full Name', value: 'Praveen Lakshan Perera (J. A. P. L. Perera)' },
-  { label: 'Role', value: 'Software Engineering Undergraduate, Co-Founder Of LexoraTech & Creator At LuckyLabs' },
+  { label: 'Role', value: 'Software Engineering Undergraduate, Co-Founder Of LexoraTech & Creator At Lucky Builds' },
   { label: 'Location', value: 'Sri Lanka' },
   { label: 'Focus', value: 'Web Development, Software Application Development, Mobile Application Development, AI Systems & Premium UI/UX' },
   { label: 'Next Milestone', value: 'Pursue MSc In Software Engineering By Late 2028' },
@@ -126,7 +126,7 @@ export const CORE_POSITIONING: PositioningItem[] = [
     id: 'founder',
     title: 'Founder Mindset',
     description:
-      'Operating With Ownership, Speed Of Execution, And Product Craft Across LexoraTech And LuckyLabs Initiatives.',
+      'Operating With Ownership, Speed Of Execution, And Product Craft Across LexoraTech And Lucky Builds Initiatives.',
     accent: 'gold',
     iconName: 'rocket',
   },
@@ -160,7 +160,7 @@ export const PROJECTS: ProjectItem[] = [
     status: 'Release V1.0.0',
     statusTone: 'live',
     featured: true,
-    role: 'Creator & Systems Architect · LuckyLabs',
+    role: 'Creator & Systems Architect · Lucky Builds',
     description:
       'Flagship Native Windows 10/11 Storage Intelligence, Hardware Telemetry, And Optimization Suite Engineered In .NET 8 WPF With Zero Bloat, 14 Integrated Desktop Workspaces, An Interactive Radial Sunburst Visualizer, 55+ Verified Cache Targets, And 100% Offline Privacy.',
     highlights: [
@@ -378,7 +378,7 @@ export const JOURNEY_ITEMS = [
   },
   {
     period: 'Current',
-    title: 'Co-Founder Of LexoraTech & Creator At LuckyLabs',
+    title: 'Co-Founder Of LexoraTech & Creator At Lucky Builds',
     description:
       'Building Digital Products Including Lexora Store, Lexora Apps (34+ Browser Tools), And CLERVYN — A Flagship Native .NET 8 Windows Storage Intelligence And Hardware Telemetry Suite.',
   },
@@ -437,10 +437,10 @@ export const FAQ_ITEMS = [
   {
     question: 'Who Is Praveen Lakshan Perera And What Does He Specialize In?',
     answer:
-      'Praveen Lakshan Perera (J. A. P. L. Perera) Is A Final-Year Software Engineering Undergraduate Based In Sri Lanka, Co-Founder Of LexoraTech, And Creator At LuckyLabs. He Specializes In Full-Stack Web Engineering (Next.js, React, TypeScript), Native Windows Desktop Systems (.NET 8 WPF & Win32 Interop), Android Mobile Apps (Kotlin & SQLite), And AI-Driven Product Experiences.',
+      'Praveen Lakshan Perera (J. A. P. L. Perera) Is A Final-Year Software Engineering Undergraduate Based In Sri Lanka, Co-Founder Of LexoraTech, And Creator At Lucky Builds. He Specializes In Full-Stack Web Engineering (Next.js, React, TypeScript), Native Windows Desktop Systems (.NET 8 WPF & Win32 Interop), Android Mobile Apps (Kotlin & SQLite), And AI-Driven Product Experiences.',
   },
   {
-    question: 'What Is CLERVYN By LuckyLabs?',
+    question: 'What Is CLERVYN By Lucky Builds?',
     answer:
       'CLERVYN Is A Flagship Native Windows 10/11 Storage Intelligence, Hardware Telemetry, And Optimization Suite Engineered By Praveen Lakshan Perera In .NET 8 WPF. It Combines 14 Desktop Workspaces — Including An Interactive Radial Sunburst Analyzer, 55+ Safe Cache Sweepers, Live CPU & NVMe S.M.A.R.T. Temperatures, RAM Boost, SHA-256 Duplicate Verification, And A DoD 5220.22-M File Shredder — Running 100% Offline With Zero Telemetry.',
   },

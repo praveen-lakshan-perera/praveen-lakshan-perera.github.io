@@ -103,7 +103,7 @@ export function Footer({ onOpenCommand }: FooterProps) {
               </a>
 
               <p className="mt-4 text-sm leading-[1.78] text-slate-600 dark:text-slate-300">
-                Co-Founder Of LexoraTech &amp; Creator At LuckyLabs. Crafting Scalable Web Platforms, Native Windows &amp; Mobile Apps, And AI-Driven Product Experiences.
+                Co-Founder Of LexoraTech &amp; Creator At Lucky Builds. Crafting Scalable Web Platforms, Native Windows &amp; Mobile Apps, And AI-Driven Product Experiences.
               </p>
             </div>
 
