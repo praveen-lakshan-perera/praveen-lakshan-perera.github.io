@@ -150,6 +150,7 @@ export function ContactSection() {
                 <div className="flex items-center justify-between gap-3 rounded-[22px] border border-white/10 bg-white/[0.07] p-4 transition-colors hover:border-brand-gold/35 hover:bg-white/[0.1]">
                   <a
                     href={`mailto:${PROFILE.email}`}
+                    rel="me"
                     className="flex min-w-0 flex-1 items-center gap-3.5"
                   >
                     <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-brand-gold-2 to-brand-gold text-slate-950">
@@ -186,7 +187,7 @@ export function ContactSection() {
                 <a
                   href={PROFILE.linkedin}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener noreferrer me"
                   className="flex items-center gap-3.5 rounded-[22px] border border-white/10 bg-white/[0.07] p-4 transition-all hover:-translate-y-0.5 hover:border-brand-gold/35 hover:bg-white/[0.1]"
                 >
                   <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-brand-gold-2 to-brand-gold text-slate-950">
@@ -203,7 +204,7 @@ export function ContactSection() {
                 <a
                   href={PROFILE.github}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener noreferrer me"
                   className="flex items-center gap-3.5 rounded-[22px] border border-white/10 bg-white/[0.07] p-4 transition-all hover:-translate-y-0.5 hover:border-brand-gold/35 hover:bg-white/[0.1]"
                 >
                   <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-brand-gold-2 to-brand-gold text-slate-950">

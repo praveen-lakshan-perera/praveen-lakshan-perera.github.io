@@ -34,7 +34,7 @@ export function Footer() {
                   key={social.label}
                   href={social.href}
                   target={social.external ? '_blank' : undefined}
-                  rel={social.external ? 'noopener noreferrer' : undefined}
+                  rel={social.external ? 'noopener noreferrer me' : 'me'}
                   aria-label={social.label}
                   className="grid h-11 w-11 place-items-center rounded-2xl bg-gradient-to-br from-brand-gold-2 to-brand-gold text-slate-950 transition-transform duration-200 hover:-translate-y-1 hover:shadow-gold"
                 >

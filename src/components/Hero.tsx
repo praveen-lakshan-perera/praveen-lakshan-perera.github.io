@@ -48,9 +48,9 @@ export function Hero({ onOpenCommand }: HeroProps) {
             </div>
 
             {/* Crisp Unclipped Editorial Typography */}
-            <h1 className="mt-7 text-[clamp(2.75rem,5.2vw,4.55rem)] font-black leading-[1.02] tracking-[-0.055em] text-brand-navy dark:text-white">
-              {PROFILE.name}
-              <span className="text-gradient-luxury animate-shimmer mt-2 block px-1 pb-2 font-serif text-[clamp(2.45rem,4.75vw,4.15rem)] font-bold italic leading-[1.12] tracking-[-0.025em]">
+            <h1 className="mt-7 text-[clamp(2.45rem,4.4vw,3.95rem)] font-black leading-[1.03] tracking-[-0.05em] text-brand-navy dark:text-white">
+              {PROFILE.fullName}
+              <span className="text-gradient-luxury animate-shimmer mt-2 block px-1 pb-2 font-serif text-[clamp(2.3rem,4.35vw,3.8rem)] font-bold italic leading-[1.12] tracking-[-0.025em]">
                 {PROFILE.headlineDisplay}
               </span>
             </h1>
