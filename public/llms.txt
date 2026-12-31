@@ -24,7 +24,8 @@
 - **Luxenova**: Modern native Android mobile application engineered with Kotlin, SQLite, and clean architecture.
 - **Nimithi**: Luxury AI-driven AstroVedic web platform with bilingual Sinhala and English support built on Next.js & TypeScript.
 
-## Core Technologies
+## Core Capabilities & Technologies
+- Core Disciplines: Web Development, Software Application Development, Mobile Application Development, Desktop Application Development, AI Product Engineering, UI/UX Design
 - Frontend: Next.js, React, TypeScript, JavaScript, Tailwind CSS, Framer Motion, HTML5, CSS3
 - Backend & Native Desktop: C#, .NET 8, WPF, Win32 Interop, Node.js, Express.js, PHP, Java, REST APIs
 - Mobile & Data: Kotlin, Android, SQLite, MySQL, MongoDB, Firebase

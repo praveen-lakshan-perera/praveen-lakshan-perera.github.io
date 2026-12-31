@@ -69,7 +69,7 @@ export const PROFILE_DETAILS = [
   { label: 'Full Name', value: 'Praveen Lakshan Perera (J. A. P. L. Perera)' },
   { label: 'Role', value: 'Software Engineering Undergraduate, Co-Founder Of LexoraTech & Creator At LuckyLabs' },
   { label: 'Location', value: 'Sri Lanka' },
-  { label: 'Focus', value: 'Full-Stack Web, Native Windows (.NET 8), Mobile (Kotlin), AI Systems & Premium UI/UX' },
+  { label: 'Focus', value: 'Web Development, Software Application Development, Mobile Application Development, AI Systems & Premium UI/UX' },
   { label: 'Next Milestone', value: 'Pursue MSc In Software Engineering By Late 2028' },
 ] as const;
 
