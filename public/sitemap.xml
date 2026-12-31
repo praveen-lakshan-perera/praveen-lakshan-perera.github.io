@@ -1,31 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
 <urlset
   xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-  xmlns:xhtml="http://www.w3.org/1999/xhtml"
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
 >
   <url>
     <loc>https://praveen-lakshan-perera.github.io/</loc>
     <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://praveen-lakshan-perera.github.io/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://praveen-lakshan-perera.github.io/" />
     <image:image>
       <image:loc>https://praveen-lakshan-perera.github.io/og-image.png</image:loc>
-      <image:title>Praveen Lakshan Perera | Software Engineer</image:title>
-      <image:caption>Official portfolio of Praveen Lakshan Perera (J. A. P. L. Perera / Praveen Lakshan / Lakshan Perera / Praveen Perera), Software Engineer in Sri Lanka, Co-Founder of LexoraTech, and creator of CLERVYN.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://praveen-lakshan-perera.github.io/showcase/clervyn-3d.jpg</image:loc>
-      <image:title>CLERVYN by Praveen Lakshan Perera (LuckyLabs) — Native Windows .NET 8 WPF Suite</image:title>
-      <image:caption>3D radial storage sunburst and NVMe telemetry artwork for CLERVYN, engineered by Praveen Lakshan Perera.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://praveen-lakshan-perera.github.io/showcase/ai-3d.jpg</image:loc>
-      <image:title>Agentic AI &amp; Generative UI by Praveen Lakshan Perera</image:title>
-      <image:caption>3D sapphire crystal and gold orbital artwork representing Agentic AI, MCP Workflows, and Generative UI by Praveen Lakshan Perera.</image:caption>
     </image:image>
   </url>
 </urlset>
