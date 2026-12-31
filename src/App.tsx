@@ -5,7 +5,6 @@ import { AmbientBackdrop } from './components/AmbientBackdrop';
 import { BackToTop } from './components/BackToTop';
 import { CommandPalette } from './components/CommandPalette';
 import { ContactSection } from './components/ContactSection';
-import { CursorGlow } from './components/CursorGlow';
 import { FaqSection } from './components/FaqSection';
 import { Footer } from './components/Footer';
 import { Hero } from './components/Hero';
@@ -43,7 +42,6 @@ export default function App() {
 
       {/* Smooth silk aurora backdrop — zero grid squares */}
       <AmbientBackdrop />
-      <CursorGlow />
 
       <Navbar onOpenCommand={() => setCommandOpen(true)} />
       <CommandPalette open={commandOpen} onClose={() => setCommandOpen(false)} />
@@ -62,7 +60,7 @@ export default function App() {
         <ContactSection />
       </main>
 
-      <Footer />
+      <Footer onOpenCommand={() => setCommandOpen(true)} />
       <BackToTop />
     </div>
   );
