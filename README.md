@@ -59,7 +59,7 @@ Engineered From The Ground Up In **React 19 + TypeScript + Vite + Tailwind CSS +
 
 | Project | Platform / Category | Status | Highlights |
 | :--- | :--- | :---: | :--- |
-| **[CLERVYN](https://github.com/PraveenLakshan)** | Native Windows 10/11 (`.NET 8 WPF`) | `Release V1.0.0` | Flagship storage intelligence, live CPU & NVMe S.M.A.R.T. IOCTL hardware telemetry, 14 desktop modules, radial sunburst visualizer, 55+ safe caches, SHA-256 duplicate finder, DoD 5220.22-M shredder, DISM/VHDX tools, 100% offline |
+| **[CLERVYN](https://github.com/praveen-lakshan-perera)** | Native Windows 10/11 (`.NET 8 WPF`) | `Release V1.0.0` | Flagship storage intelligence, live CPU & NVMe S.M.A.R.T. IOCTL hardware telemetry, 14 desktop modules, radial sunburst visualizer, 55+ safe caches, SHA-256 duplicate finder, DoD 5220.22-M shredder, DISM/VHDX tools, 100% offline |
 | **[Lexora Store](https://www.lexoratech.store/)** | Web E-Commerce | `Live Product` | Curated online storefront for desk, school, office, tech, gift, and everyday essentials with island-wide delivery across Sri Lanka |
 | **[Lexora Apps](https://apps.lexoratech.com/)** | Browser Productivity Suite | `Live Platform` | Privacy-first browser workspace with **34+ instant tools** for image, video, audio, developer utilities, file conversion, and career workflows |
 | **Luxenova** | Native Android (`Kotlin` / `SQLite`) | `In Development` | Modular Kotlin Android architecture with local-first SQLite persistence and refined mobile UI flows |
@@ -202,7 +202,7 @@ Software Engineer · Co-Founder Of **LexoraTech** · Creator At **LuckyLabs**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-praveen--lakshan--perera.github.io-1E3A8A?style=flat-square&logo=googlechrome&logoColor=white)](https://praveen-lakshan-perera.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-praveen--lakshan--perera-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/praveen-lakshan-perera/)
-[![GitHub](https://img.shields.io/badge/GitHub-PraveenLakshan-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PraveenLakshan)
+[![GitHub](https://img.shields.io/badge/GitHub-praveen--lakshan--perera-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/praveen-lakshan-perera)
 [![Email](https://img.shields.io/badge/Email-praveenlakshan05%40gmail.com-D4AF37?style=flat-square&logo=gmail&logoColor=black)](mailto:praveenlakshan05@gmail.com)
 
 </div>
