@@ -4,6 +4,7 @@ import {
   Check,
   ChevronDown,
   Copy,
+  ExternalLink,
   Github,
   Linkedin,
   Mail,
@@ -21,7 +22,13 @@ export function ContactSection() {
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [highlightedIdx, setHighlightedIdx] = useState(0);
   const [status, setStatus] = useState<{ text: string; tone: 'success' | 'error' } | null>(null);
+  const [preparedEmail, setPreparedEmail] = useState<{
+    mailtoUrl: string;
+    gmailUrl: string;
+    plainText: string;
+  } | null>(null);
   const [copied, setCopied] = useState(false);
+  const [copiedMessage, setCopiedMessage] = useState(false);
 
   const dropdownRef = useRef<HTMLDivElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
@@ -37,7 +44,7 @@ export function ContactSection() {
   }, []);
 
   useEffect(() => {
-    if (!status) return;
+    if (!status || status.tone === 'success') return;
     const timer = window.setTimeout(() => setStatus(null), 5000);
     return () => window.clearTimeout(timer);
   }, [status]);
@@ -79,10 +86,22 @@ export function ContactSection() {
     }
   }
 
+  async function handleCopyPreparedMessage() {
+    if (!preparedEmail) return;
+    try {
+      await navigator.clipboard.writeText(preparedEmail.plainText);
+      setCopiedMessage(true);
+      window.setTimeout(() => setCopiedMessage(false), 2200);
+    } catch {
+      // Clipboard API unavailable
+    }
+  }
+
   function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
 
     if (!name.trim() || !email.trim() || !subject.trim() || !projectType.trim() || !message.trim()) {
+      setPreparedEmail(null);
       setStatus({
         text: 'Please Complete All Required Fields, Including Selecting A Project Type.',
         tone: 'error',
@@ -93,24 +112,42 @@ export function ContactSection() {
       return;
     }
 
-    const mailSubject = encodeURIComponent(`[Portfolio Contact] ${subject.trim()}`);
-    const mailBody = encodeURIComponent(
-      `Hello Praveen,\n\n` +
-        `Name: ${name.trim()}\n` +
-        `Email: ${email.trim()}\n` +
-        `Project Type: ${projectType.trim()}\n\n` +
-        `Message:\n${message.trim()}\n\n` +
-        `Best Regards,\n${name.trim()}`
-    );
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+      setPreparedEmail(null);
+      setStatus({
+        text: 'Please Enter A Valid Email Address.',
+        tone: 'error',
+      });
+      return;
+    }
 
+    const rawSubject = `[Portfolio Contact] ${subject.trim()}`;
+    const rawBody =
+      `Hello Praveen,\n\n` +
+      `Name: ${name.trim()}\n` +
+      `Email: ${email.trim()}\n` +
+      `Project Type: ${projectType.trim()}\n\n` +
+      `Message:\n${message.trim()}\n\n` +
+      `Best Regards,\n${name.trim()}`;
+
+    const mailSubject = encodeURIComponent(rawSubject);
+    const mailBody = encodeURIComponent(rawBody);
+    const mailtoUrl = `mailto:${PROFILE.email}?subject=${mailSubject}&body=${mailBody}`;
+    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(PROFILE.email)}&su=${mailSubject}&body=${mailBody}`;
+    const plainText = `To: ${PROFILE.email}\nSubject: ${rawSubject}\n\n${rawBody}`;
+
+    setPreparedEmail({ mailtoUrl, gmailUrl, plainText });
     setStatus({
-      text: 'Opening Your Email App With The Message Prepared.',
+      text: 'Your Email Is Ready! Choose Gmail Web, Your Default Mail App, Or Copy The Message Below.',
       tone: 'success',
     });
 
-    window.setTimeout(() => {
-      window.location.href = `mailto:${PROFILE.email}?subject=${mailSubject}&body=${mailBody}`;
-    }, 350);
+    // Trigger default mail client synchronously inside the user gesture
+    const link = document.createElement('a');
+    link.href = mailtoUrl;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
   }
 
   return (
@@ -413,7 +450,7 @@ export function ContactSection() {
                   </button>
 
                   <p className="text-xs text-slate-500 dark:text-slate-400">
-                    Opens Your Email App — No Form Data Is Stored.
+                    Opens Gmail Or Your Email App — No Form Data Is Stored.
                   </p>
                 </div>
 
@@ -424,13 +461,53 @@ export function ContactSection() {
                       initial={{ opacity: 0, y: 8 }}
                       animate={{ opacity: 1, y: 0 }}
                       exit={{ opacity: 0, y: 4 }}
-                      className={`mt-4 rounded-2xl border px-4 py-3 text-sm font-bold ${
+                      className={`mt-4 rounded-2xl border px-4 py-3.5 text-sm font-bold ${
                         status.tone === 'success'
-                          ? 'border-emerald-500/25 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
+                          ? 'border-emerald-500/25 bg-emerald-500/10 text-emerald-800 dark:text-emerald-300'
                           : 'border-rose-500/25 bg-rose-500/10 text-rose-700 dark:text-rose-300'
                       }`}
                     >
-                      {status.text}
+                      <p>{status.text}</p>
+
+                      {status.tone === 'success' && preparedEmail && (
+                        <div className="mt-3 flex flex-wrap gap-2">
+                          <a
+                            href={preparedEmail.gmailUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-brand-blue via-brand-blue-2 to-brand-purple px-4 py-2 text-xs font-extrabold text-white shadow-sm transition-transform hover:-translate-y-0.5"
+                          >
+                            Open In Gmail
+                            <ExternalLink className="h-3.5 w-3.5" />
+                          </a>
+
+                          <a
+                            href={preparedEmail.mailtoUrl}
+                            className="inline-flex items-center gap-1.5 rounded-full border border-emerald-700/20 bg-white/90 px-4 py-2 text-xs font-extrabold text-brand-navy transition-all hover:-translate-y-0.5 hover:bg-white dark:border-white/15 dark:bg-white/10 dark:text-white"
+                          >
+                            <Mail className="h-3.5 w-3.5" />
+                            Open Mail App
+                          </a>
+
+                          <button
+                            type="button"
+                            onClick={handleCopyPreparedMessage}
+                            className="inline-flex items-center gap-1.5 rounded-full border border-emerald-700/20 bg-white/90 px-4 py-2 text-xs font-extrabold text-brand-navy transition-all hover:-translate-y-0.5 hover:bg-white dark:border-white/15 dark:bg-white/10 dark:text-white"
+                          >
+                            {copiedMessage ? (
+                              <>
+                                <Check className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" />
+                                Message Copied
+                              </>
+                            ) : (
+                              <>
+                                <Copy className="h-3.5 w-3.5" />
+                                Copy Message
+                              </>
+                            )}
+                          </button>
+                        </div>
+                      )}
                     </motion.div>
                   )}
                 </AnimatePresence>
