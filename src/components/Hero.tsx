@@ -38,17 +38,8 @@ export function Hero({ onOpenCommand }: HeroProps) {
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
             className="text-center lg:text-left"
           >
-            {/* Refined Kicker Pill with Live Pulse */}
-            <div className="inline-flex items-center gap-2.5 rounded-full border border-brand-blue/15 bg-white/90 px-4 py-2 text-[0.75rem] font-extrabold text-brand-blue shadow-[0_14px_36px_rgba(15,23,42,0.08)] ring-1 ring-inset ring-white/80 backdrop-blur-xl dark:border-brand-gold/30 dark:bg-white/[0.06] dark:text-brand-gold-2 dark:ring-white/10">
-              <span className="relative flex h-2 w-2 shrink-0">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-gold opacity-75" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-brand-gold" />
-              </span>
-              <span>{PROFILE.kicker}</span>
-            </div>
-
             {/* Crisp Unclipped Editorial Typography */}
-            <h1 className="mt-7 text-[clamp(2.45rem,4.4vw,3.95rem)] font-black leading-[1.03] tracking-[-0.05em] text-brand-navy dark:text-white">
+            <h1 className="text-[clamp(2.45rem,4.4vw,3.95rem)] font-black leading-[1.03] tracking-[-0.05em] text-brand-navy dark:text-white">
               {PROFILE.fullName}
               <span className="text-gradient-luxury animate-shimmer mt-2 block px-1 pb-2 font-serif text-[clamp(2.3rem,4.35vw,3.8rem)] font-bold italic leading-[1.12] tracking-[-0.025em]">
                 {PROFILE.headlineDisplay}
