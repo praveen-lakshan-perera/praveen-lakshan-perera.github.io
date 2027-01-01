@@ -271,7 +271,7 @@ export function Footer({ onOpenCommand }: FooterProps) {
           <p>
             &copy; {year}{' '}
             <strong className="font-extrabold text-brand-navy dark:text-slate-200">
-              {PROFILE.fullName} ({PROFILE.initialsName})
+              {PROFILE.fullName} ( {PROFILE.initialsName} )
             </strong>
             . All Rights Reserved.
           </p>
