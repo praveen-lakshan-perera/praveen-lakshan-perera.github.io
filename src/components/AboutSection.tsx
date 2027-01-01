@@ -10,7 +10,7 @@ export function AboutSection() {
         <SectionHeader
           eyebrow="About Me"
           title="Engineering Premium Digital Products With Purpose And Precision"
-          description="Praveen Lakshan Perera (J. A. P. L. Perera) — Final-Year Software Engineering Undergraduate, Co-Founder Of LexoraTech, And Creator At Lucky Builds In Sri Lanka."
+          description="Praveen Lakshan Perera (J. A. P. L. Perera) — Final-Year Software Engineering Undergraduate And Creator At Lucky Builds In Sri Lanka."
           align="center"
         />
 
@@ -33,7 +33,7 @@ export function AboutSection() {
                   I Build Software That Unites Scalable Architecture, Thoughtful UI/UX, Measurable Business Value, And Everyday Usability — Spanning Full-Stack Web Platforms, Native Windows Applications Like <strong className="font-semibold text-brand-navy dark:text-slate-100">CLERVYN</strong> (.NET 8 WPF), Android Apps In Kotlin, E-Commerce Stores, And Browser-Based Creator Suites.
                 </p>
                 <p>
-                  Through <strong className="font-semibold text-brand-navy dark:text-slate-100">LexoraTech</strong> And <strong className="font-semibold text-brand-navy dark:text-slate-100">Lucky Builds</strong>, My Goal Is To Ship Software That Feels Technically Rock-Solid, Visually Timeless, And Engineered To Scale.
+                  Through <strong className="font-semibold text-brand-navy dark:text-slate-100">Lucky Builds</strong> And My Independent Product Work, My Goal Is To Ship Software That Feels Technically Rock-Solid, Visually Timeless, And Engineered To Scale.
                 </p>
               </div>
             </SpotlightCard>

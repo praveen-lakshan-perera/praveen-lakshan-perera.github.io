@@ -13,7 +13,7 @@ export const PROFILE = {
   monogram: 'PL',
   role: 'Software Engineer',
   headlineDisplay: 'Premium Product Engineer',
-  kicker: 'Software Engineer • Co-Founder Of LexoraTech • Founder Of Lucky Builds',
+  kicker: 'Software Engineer • Founder Of Lucky Builds',
   heroCopy:
     'I Build Scalable Web Platforms, Native Windows & Android Applications, E-Commerce Ecosystems, And AI-Powered Experiences With A Founder-Level Product Mindset.',
   email: 'praveenlakshan05@gmail.com',
@@ -40,8 +40,8 @@ export const HERO_META = [
     subtitle: 'Software Engineering Undergraduate',
   },
   {
-    title: 'Co-Founder',
-    subtitle: 'LexoraTech & Lucky Builds',
+    title: 'Founder',
+    subtitle: 'Lucky Builds',
   },
   {
     title: 'AI + Native UI',
@@ -67,7 +67,7 @@ export const MARQUEE_TECH = [
 
 export const PROFILE_DETAILS = [
   { label: 'Full Name', value: 'Praveen Lakshan Perera (J. A. P. L. Perera)' },
-  { label: 'Role', value: 'Software Engineering Undergraduate, Co-Founder Of LexoraTech & Creator At Lucky Builds' },
+  { label: 'Role', value: 'Software Engineering Undergraduate, Co-Founder & Creator At Lucky Builds' },
   { label: 'Location', value: 'Sri Lanka' },
   { label: 'Focus', value: 'Web Development, Software Application Development, Mobile Application Development, AI Systems & Premium UI/UX' },
   { label: 'Next Milestone', value: 'Pursue MSc In Software Engineering By Late 2028' },
@@ -126,7 +126,7 @@ export const CORE_POSITIONING: PositioningItem[] = [
     id: 'founder',
     title: 'Founder Mindset',
     description:
-      'Operating With Ownership, Speed Of Execution, And Product Craft Across LexoraTech And Lucky Builds Initiatives.',
+      'Operating With Ownership, Speed Of Execution, And Product Craft Across Lucky Builds And Independent Product Initiatives.',
     accent: 'gold',
     iconName: 'rocket',
   },
@@ -190,7 +190,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'Web',
     status: 'Live Product',
     statusTone: 'live',
-    role: 'Co-Founder & Lead Product Engineer',
+    role: 'Lead Product Engineer',
     description:
       'A Curated Online Store Built For Desk, School, Office, Tech, Gift, And Everyday Essentials With Island-Wide Delivery Across Sri Lanka.',
     highlights: [
@@ -213,7 +213,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'Web',
     status: 'Live Platform',
     statusTone: 'live',
-    role: 'Co-Founder & Full-Stack Architect',
+    role: 'Full-Stack Architect',
     description:
       'A Browser-Based Creator And Productivity Workspace Featuring 34+ Tools For Image Editing, Video, Audio, Developer Utilities, File Conversion, And Career Workflows.',
     highlights: [
@@ -378,7 +378,7 @@ export const JOURNEY_ITEMS = [
   },
   {
     period: 'Current',
-    title: 'Co-Founder Of LexoraTech & Creator At Lucky Builds',
+    title: 'Founder & Creator At Lucky Builds',
     description:
       'Building Digital Products Including Lexora Store, Lexora Apps (34+ Browser Tools), And CLERVYN — A Flagship Native .NET 8 Windows Storage Intelligence And Hardware Telemetry Suite.',
   },
@@ -437,7 +437,7 @@ export const FAQ_ITEMS = [
   {
     question: 'Who Is Praveen Lakshan Perera And What Does He Specialize In?',
     answer:
-      'Praveen Lakshan Perera (J. A. P. L. Perera) Is A Final-Year Software Engineering Undergraduate Based In Sri Lanka, Co-Founder Of LexoraTech, And Creator At Lucky Builds. He Specializes In Full-Stack Web Engineering (Next.js, React, TypeScript), Native Windows Desktop Systems (.NET 8 WPF & Win32 Interop), Android Mobile Apps (Kotlin & SQLite), And AI-Driven Product Experiences.',
+      'Praveen Lakshan Perera (J. A. P. L. Perera) Is A Final-Year Software Engineering Undergraduate Based In Sri Lanka And Creator At Lucky Builds. He Specializes In Full-Stack Web Engineering (Next.js, React, TypeScript), Native Windows Desktop Systems (.NET 8 WPF & Win32 Interop), Android Mobile Apps (Kotlin & SQLite), And AI-Driven Product Experiences.',
   },
   {
     question: 'What Is CLERVYN By Lucky Builds?',
@@ -445,9 +445,9 @@ export const FAQ_ITEMS = [
       'CLERVYN Is A Flagship Native Windows 10/11 Storage Intelligence, Hardware Telemetry, And Optimization Suite Engineered By Praveen Lakshan Perera In .NET 8 WPF. It Combines 14 Desktop Workspaces — Including An Interactive Radial Sunburst Analyzer, 55+ Safe Cache Sweepers, Live CPU & NVMe S.M.A.R.T. Temperatures, RAM Boost, SHA-256 Duplicate Verification, And A DoD 5220.22-M File Shredder — Running 100% Offline With Zero Telemetry.',
   },
   {
-    question: 'What Digital Products Are Built Under LexoraTech?',
+    question: 'What Live Web Platforms Has Praveen Built?',
     answer:
-      'LexoraTech Powers Live Consumer And Productivity Platforms Including Lexora Store (An Island-Wide Sri Lankan E-Commerce Store For Desk, Tech, And Everyday Essentials) And Lexora Apps (A Privacy-First Browser Workspace With 34+ Instant Tools For Media Editing, File Conversion, Developer Utilities, And Career Workflows).',
+      'Praveen Has Built Live Consumer And Productivity Web Platforms Including Lexora Store (An Island-Wide Sri Lankan E-Commerce Store For Desk, Tech, And Everyday Essentials) And Lexora Apps (A Privacy-First Browser Workspace With 34+ Instant Tools For Media Editing, File Conversion, Developer Utilities, And Career Workflows).',
   },
   {
     question: 'Is Praveen Available For Software Engineering Collaborations Or Product Builds?',

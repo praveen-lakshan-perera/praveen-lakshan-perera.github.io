@@ -51,7 +51,6 @@ export function Footer({ onOpenCommand }: FooterProps) {
 
   const productLinks = [
     { label: 'CLERVYN (.NET 8)', href: '#projects', external: false, live: true },
-    { label: 'LexoraTech Studio', href: 'https://lexoratech.com/', external: true, live: true },
     { label: 'Lexora Store', href: 'https://www.lexoratech.store/', external: true, live: true },
     { label: 'Lexora Apps', href: 'https://apps.lexoratech.com/', external: true, live: true },
     { label: 'Luxenova Mobile', href: '#projects', external: false, live: false },
@@ -103,7 +102,7 @@ export function Footer({ onOpenCommand }: FooterProps) {
               </a>
 
               <p className="mt-4 text-sm leading-[1.78] text-slate-600 dark:text-slate-300">
-                Co-Founder Of LexoraTech &amp; Creator At Lucky Builds. Crafting Scalable Web Platforms, Native Windows &amp; Mobile Apps, And AI-Driven Product Experiences.
+                Founder &amp; Creator At Lucky Builds. Crafting Scalable Web Platforms, Native Windows &amp; Mobile Apps, And AI-Driven Product Experiences.
               </p>
             </div>
 

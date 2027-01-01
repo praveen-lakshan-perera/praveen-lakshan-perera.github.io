@@ -14,7 +14,7 @@ export function FaqSection() {
         <SectionHeader
           eyebrow="FAQ & Collaboration"
           title="Common Questions About My Work & Engineering Process"
-          description="Quick Answers On Collaboration, Technical Focus, CLERVYN, LexoraTech, And Availability."
+          description="Quick Answers On Collaboration, Technical Focus, CLERVYN, Featured Projects, And Availability."
           align="center"
         />
 

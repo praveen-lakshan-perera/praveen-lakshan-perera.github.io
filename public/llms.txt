@@ -1,26 +1,25 @@
 # Praveen Lakshan Perera (J. A. P. L. Perera)
 
-> Official portfolio of Praveen Lakshan Perera — Software Engineer, Product Builder, Co-Founder of LexoraTech, and Creator at Lucky Builds in Sri Lanka.
+> Official portfolio of Praveen Lakshan Perera — Software Engineer, Product Builder, and Creator at Lucky Builds in Sri Lanka.
 
 ## Identity & Name Variations
 - Full Name: Praveen Lakshan Perera
 - Initials: J. A. P. L. Perera (J A P L Perera)
 - Common Names: Praveen Lakshan, Lakshan Perera, Praveen Perera
 - Location: Sri Lanka
-- Role: Final-Year Software Engineering Undergraduate, Co-Founder of LexoraTech, Founder/Creator at Lucky Builds
+- Role: Final-Year Software Engineering Undergraduate, Co-Founder & Creator at Lucky Builds
 
 ## Official Links
 - Portfolio: https://praveen-lakshan-perera.github.io/
 - LinkedIn: https://www.linkedin.com/in/praveen-lakshan-perera/
 - GitHub: https://github.com/praveen-lakshan-perera
-- LexoraTech: https://lexoratech.com/
 - Bio Link: https://bio.link/praveenlakshan
 - Email: praveenlakshan05@gmail.com
 
 ## Featured Projects
 - **CLERVYN (v1.0.0 — Lucky Builds)**: Native Windows 10/11 storage intelligence, hardware telemetry (live CPU temp & NVMe S.M.A.R.T. IOCTL), and optimization suite engineered in .NET 8 WPF with 14 modules, radial sunburst disk visualizer, 55+ verified cache targets, SHA-256 duplicate finder, DoD 5220.22-M shredder, DISM/VHDX tools, and 100% offline zero-telemetry architecture.
-- **Lexora Store (LexoraTech)**: Curated e-commerce store for desk, school, office, tech, gift, and everyday essentials with island-wide delivery across Sri Lanka (https://www.lexoratech.store/).
-- **Lexora Apps (LexoraTech)**: Privacy-first browser-based creator and productivity suite with 34+ instant tools for image, video, audio, file conversion, developer utilities, and career workflows (https://apps.lexoratech.com/).
+- **Lexora Store**: Curated e-commerce store for desk, school, office, tech, gift, and everyday essentials with island-wide delivery across Sri Lanka (https://www.lexoratech.store/).
+- **Lexora Apps**: Privacy-first browser-based creator and productivity suite with 34+ instant tools for image, video, audio, file conversion, developer utilities, and career workflows (https://apps.lexoratech.com/).
 - **Luxenova**: Modern native Android mobile application engineered with Kotlin, SQLite, and clean architecture.
 - **Nimithi**: Luxury AI-driven AstroVedic web platform with bilingual Sinhala and English support built on Next.js & TypeScript.
 
