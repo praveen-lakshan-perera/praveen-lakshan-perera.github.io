@@ -13,7 +13,7 @@ export const PROFILE = {
   monogram: 'PL',
   role: 'Software Engineer',
   headlineDisplay: 'Premium Product Engineer',
-  kicker: 'Software Engineer • Founder Of Lucky Builds',
+  kicker: 'Software Engineer',
   heroCopy:
     'I Build Scalable Web Platforms, Native Windows & Android Applications, E-Commerce Ecosystems, And AI-Powered Experiences With A Founder-Level Product Mindset.',
   email: 'praveenlakshan05@gmail.com',
